@@ -24,7 +24,7 @@ async function testConciseOutput() {
 
 async function testWithOption(apiKey, showFullResponse) {
   const requestBody = {
-    model: 'google/gemini-2.5-flash-image-preview:free',
+    model: 'google/gemini-2.5-flash-image-preview',
     messages: [
       {
         role: 'user',
@@ -45,7 +45,7 @@ async function testWithOption(apiKey, showFullResponse) {
         'Authorization': `Bearer ${apiKey}`,
         'Content-Type': 'application/json',
         'HTTP-Referer': 'https://github.com/openrouter-image-gen-mcp',
-        'X-Title': 'OpenRouter Image Test'
+        'X-Title': 'OpenRouter Image Generation MCP Test',
       },
       body: JSON.stringify(requestBody)
     });

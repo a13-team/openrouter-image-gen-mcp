@@ -16,7 +16,7 @@ async function testImageGeneration() {
   
   // Test with Gemini image generation - correct model
   const requestBody = {
-    model: 'google/gemini-2.5-flash-image-preview:free',
+    model: 'google/gemini-2.5-flash-image-preview',
     messages: [
       {
         role: 'user',

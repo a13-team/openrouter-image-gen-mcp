@@ -13,7 +13,7 @@ const __dirname = dirname(__filename);
 
 const OPENROUTER_API_URL = 'https://openrouter.ai/api/v1';
 
-const GEMINI_MODEL = 'google/gemini-2.5-flash-image-preview';
+const GEMINI_MODEL = 'google/gemini-2.5-flash-image';
 
 interface ImageGenerationArgs {
   prompt: string;

@@ -71,7 +71,7 @@ Generate images using AI models.
 
 **Parameters:**
 - `prompt` (required): Text description of the image to generate
-- `model`: Model to use (default: `google/gemini-2.5-flash-image-preview:free`)
+- `model`: Model to use (default: `google/gemini-2.5-flash-image-preview`)
 - `n`: Number of images to generate (1-4, default: 1)
 - `size`: Image dimensions (default: `1024x1024`)
 - `save_to_file`: Save images locally (default: false)
@@ -82,7 +82,7 @@ Generate images using AI models.
 ```json
 {
   "prompt": "A serene Japanese garden with cherry blossoms",
-  "model": "google/gemini-2.5-flash-image-preview:free",
+  "model": "google/gemini-2.5-flash-image-preview",
   "save_to_file": true,
   "filename": "japanese_garden"
 }
