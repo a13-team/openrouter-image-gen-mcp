@@ -13,7 +13,7 @@ An MCP (Model Context Protocol) server that provides image generation capabiliti
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/a13.team/openrouter-image-gen.git
+git clone https://github.com/a13.team/openrouter-image-gen-mcp.git
 cd openrouter-image-gen-mcp
 ```
 
